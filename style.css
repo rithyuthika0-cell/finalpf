@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.container{
+    width: 100%;
+    max-width: 1400px;
+    margin: 100px auto;
+
+}
+h1{
+    margin-bottom: 20pxa;
+}
+a{
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: whitesmoke;
+    background-color: rgb(16, 127, 197);
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: transparent;
+    
+}
+th,td{
+    border-bottom: 1px solid white;
+    padding: 15px;
+}
+th{
+    text-align: left;
+}
+.btn-delete{
+    background-color: red;
+    margin-left: 5px;
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: aliceblue;
+}
+.form-wrapper{
+    background-color: aliceblue;
+    width: 700px;
+    padding: 40px 40px 50px;
+    border-radius: 10px;
+}
+.form-wrapper h1 {
+    text-align: center;
+}
+input,textarea{
+    width: 100%;
+    margin: 12px;
+    border: 2px solid white;
+    outline: none;
+    border-radius: 5px;
+    font-size: 16px;
+
+}
+textarea{
+    height: 150px;
+    resize: none;
+}
+.btn-box button{
+    padding: 8px 50px ;
+    border: none;
+    font-size: 17px;
+    color: white
+    ;
+    background-color: rgb(229, 18, 18);
+     border-radius: 10px;
+}
+.btn-box a{
+    background-color: transparent;
+    color: rgb(242, 242, 242);
+    border:2px solid rgb(220, 220, 223);
+    padding: 6px 50px;
+   
+}
+ tr{
+    border: 1px solid black;
+}
+.btn-box.btn-dt{
+    background-color: red;
+}
